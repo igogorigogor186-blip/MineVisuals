@@ -1,29 +1,44 @@
-package com.minevisuals;
-
-import net.fabricmc.api.ClientModInitializer;
-import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientTickEvents;
-import net.fabricmc.fabric.api.client.keybinding.v1.KeyBindingHelper;
-import net.minecraft.client.option.KeyBinding;
-import net.minecraft.client.util.InputUtil;
-import org.lwjgl.glfw.GLFW;
-
-public final class MineVisualsClient implements ClientModInitializer {
-    private static KeyBinding openMenu;
-
-    @Override
-    public void onInitializeClient() {
-        openMenu = KeyBindingHelper.registerKeyBinding(new KeyBinding(
-                "key.minevisuals.open_menu",
-                InputUtil.Type.KEYSYM,
-                GLFW.GLFW_KEY_RIGHT_SHIFT,
-                "category.minevisuals"
-        ));
-        ClientTickEvents.END_CLIENT_TICK.register(client -> {
-            while (openMenu.wasPressed()) {
-                if (client.currentScreen == null) {
-                    client.setScreen(new MineVisualsScreen());
-                }
-            }
-        });
-    }
+{
+  "client": {
+    "modName": "MineVisuals",
+    "minecraftVersion": "1.21.4",
+    "loader": "fabric"
+  },
+  "theme": {
+    "primary": "#E91E63",
+    "secondary": "#7B2CFF",
+    "background": "#17131F",
+    "gradient": true,
+    "glow": true
+  },
+  "playerTag": {
+    "enabled": true,
+    "text": "MV",
+    "color": "#E91E63",
+    "showOnlyMineVisualsUsers": true,
+    "position": "after_name"
+  },
+  "hud": {
+    "watermark": true,
+    "arrayList": true,
+    "armorPanel": true,
+    "effectPanel": true,
+    "keystrokes": false,
+    "fpsCounter": true,
+    "coordinates": true
+  },
+  "visuals": {
+    "smoothAnimations": true,
+    "handEffects": true,
+    "particleEffects": true,
+    "jumpRing": true,
+    "motionTrail": false,
+    "worldTint": false,
+    "customBlockOutline": true
+  },
+  "utilities": {
+    "zoom": true,
+    "shulkerPreview": true,
+    "streamerMode": false
+  }
 }
