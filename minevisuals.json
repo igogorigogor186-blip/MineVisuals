@@ -1,1 +1,69 @@
-
+{
+  "client": {
+    "modName": "MineVisuals",
+    "minecraftVersion": "1.21.4",
+    "loader": "fabric",
+    "configVersion": 1
+  },
+  "theme": {
+    "name": "Raspberry Purple",
+    "primary": "#E91E63",
+    "secondary": "#7B2CFF",
+    "background": "#17131F",
+    "panel": "#211D28",
+    "text": "#F4EDF8",
+    "mutedText": "#B7A9C7",
+    "gradient": true,
+    "glow": true
+  },
+  "branding": {
+    "watermarkEnabled": true,
+    "watermarkText": "MineVisuals",
+    "tagEnabled": true,
+    "tagText": "MV",
+    "tagColor": "#E91E63",
+    "tagPosition": "after_name",
+    "showTagOnlyForMineVisualsUsers": true,
+    "tagDiscovery": {
+      "enabled": false,
+      "note": "Requires a compatible server-side plugin or another agreed network discovery mechanism."
+    }
+  },
+  "hud": {
+    "watermark": true,
+    "arrayList": true,
+    "fpsCounter": true,
+    "coordinates": true,
+    "armorPanel": true,
+    "effectPanel": true,
+    "cooldownPanel": true,
+    "foodPanel": true,
+    "keystrokes": false,
+    "sessionInfo": false
+  },
+  "visuals": {
+    "smoothAnimations": true,
+    "handEffects": true,
+    "particleEffects": true,
+    "jumpRing": true,
+    "motionTrail": false,
+    "worldTint": false,
+    "skyStyle": false,
+    "fogEffects": false,
+    "customBlockOutline": true,
+    "damageTint": true,
+    "timeOfDayVisual": false
+  },
+  "utilities": {
+    "zoom": true,
+    "shulkerPreview": true,
+    "itemHighlighter": true,
+    "streamerMode": false,
+    "soundController": false
+  },
+  "performance": {
+    "limitParticleCount": true,
+    "maxParticles": 500,
+    "animationsEnabled": true
+  }
+}
